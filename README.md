@@ -2,7 +2,7 @@
 
 Mods für Skylanders SWAP Force (PS3, BLES01860), getrennt vom normalen Omoio.
 
-**[Neueste Fassung herunterladen](https://github.com/MadMarci/omoio-werkstatt-setup/releases/latest/download/Omoio-Werkstatt-Setup.exe)** (Windows, etwa 10 MB)
+**[Neueste Fassung herunterladen](https://github.com/MadMarci/omoio-werkstatt-setup/raw/main/Omoio-Werkstatt-Setup.exe)** (1.0.1, Windows, etwa 10 MB)
 
 ## Das brauchst du vorher
 - Windows 10 oder 11 und etwa 15 GB freien Platz
@@ -23,6 +23,11 @@ Spiel, Emulator und Firmware sind nicht dabei.
 Werkstatt schließen, das neue Setup starten und denselben Ordner nehmen. Vorher löschen
 musst du nichts: Spielstände, Favoriten und Mods bleiben. Welche Fassung du hast, steht auf
 der Seite „Werkstatt“.
+
+### 1.0.1
+- „Werkstatt“ steht oben in der Leiste, dort sind „Spielstände holen“ und „Zurückschreiben“
+- Die Nummer der Fassung ist sichtbar
+- SHA-256: `a4a252115cee62c667b9317e5feb590e700334b1bb4f305d3daf5410d673c7a1`
 
 ## Entfernen
 Windows-Einstellungen, Apps, „Omoio Werkstatt“. Dein normales Omoio bleibt, wie es ist.
